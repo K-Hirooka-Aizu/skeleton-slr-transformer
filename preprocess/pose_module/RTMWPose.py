@@ -1,5 +1,9 @@
 """
 https://github.com/suvajit-patra/sl-hwgat/blob/main/hwgat/pose_modules/RTMWPose.py
+
+Derived from sl-hwgat. Copyright (c) 2024 Suvajit Patra.
+Licensed under the MIT License; see third_party_licenses/sl-hwgat_LICENSE.
+Modifications are licensed under the Apache License 2.0.
 """
 import os
 import numpy as np

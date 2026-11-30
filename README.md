@@ -1,6 +1,6 @@
 # [SSTAN]: Official Implementation of "Stack Transformer-Based Spatial-Temporal Attention Model for Dynamic Sign Language and Fingerspelling Recognition"
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
 
 
 This repository contains the official PyTorch implementation for our paper:  
@@ -8,7 +8,7 @@ This repository contains the official PyTorch implementation for our paper:
 Koki Hirooka, Abu Saleh Musa Miah, Tatsuya Murakami, Md. Al Mehedi Hasan, Yong Seok Hwang, Jungpil Shin  
 *IEEE Open Journal of the Computer Society*, vol. 7, pp. 706–717, 2026. [[IEEE Xplore]](https://ieeexplore.ieee.org/document/11478319)
 
-The MIT license covers the source code only. The datasets have their own terms of use; see [Datasets](#datasets).
+The source code is licensed under the Apache License 2.0, except for `src/sstan/models/gcn/ctrgcn.py`, which is derived from [CTR-GCN](https://github.com/Uason-Chen/CTR-GCN) and remains under CC BY-NC 4.0 (non-commercial use only). Other third-party code is listed in [NOTICE](./NOTICE). The license covers the source code only; the datasets have their own terms of use (see [Datasets](#datasets)).
 
 ## 📝 Abstract
 Hand gesture-based Sign Language Recognition (SLR) serves as a crucial communication bridge between deaf and non-deaf individuals. While Graph Convolutional Networks (GCNs) are common, they are limited by their reliance on fixed skeletal graphs. To overcome this, we propose the Stacked Spatio-Temporal Attention Network (SSTAN), a novel Transformer-based architecture. Our model employs a hierarchical, stacked design that sequentially integrates Spatial Multi-Head Attention (MHA) to capture intra-frame joint relationships and Temporal MHA to model long-range inter-frame dependencies. This approach allows the model to efficiently learn complex spatio-temporal patterns without predefined graph structures. We validated our model through extensive experiments on diverse, large-scale datasets (WLASL, JSL, and KSL). A key finding is that our model, trained entirely from scratch, achieves state-of-the-art (SOTA) performance in the challenging fingerspelling categories (JSL and KSL). Furthermore, it establishes a new SOTA for skeleton-only methods on WLASL, outperforming several approaches that rely on complex self-supervised pre-training. These results demonstrate our model's high data efficiency and its effectiveness in capturing the intricate dynamics of sign language. The official implementation is available at our GitHub repository: https://github.com/K-Hirooka-Aizu/skeleton-slr-transformer

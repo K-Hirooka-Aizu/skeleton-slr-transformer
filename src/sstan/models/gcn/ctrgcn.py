@@ -1,3 +1,8 @@
+# This file is derived from CTR-GCN (https://github.com/Uason-Chen/CTR-GCN),
+# Chen et al., ICCV 2021, and has been modified for this repository.
+# It is licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/),
+# NOT under the Apache License 2.0 that covers the rest of this repository.
+# Non-commercial use only. See NOTICE and third_party_licenses/CTR-GCN_LICENSE.
 import math
 import pdb
 import importlib
