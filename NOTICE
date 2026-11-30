@@ -1,0 +1,42 @@
+skeleton-slr-transformer
+Copyright 2025 Koki Hirooka
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE),
+except for the third-party files listed below, which remain under their
+original licenses.
+
+-------------------------------------------------------------------------------
+Third-party code
+-------------------------------------------------------------------------------
+
+src/sstan/models/gcn/ctrgcn.py
+  Derived from CTR-GCN (https://github.com/Uason-Chen/CTR-GCN),
+  Chen et al., "Channel-wise Topology Refinement Graph Convolution for
+  Skeleton-Based Action Recognition", ICCV 2021. Modified for this repository.
+  Licensed under the Creative Commons Attribution-NonCommercial 4.0
+  International License (CC BY-NC 4.0):
+  https://creativecommons.org/licenses/by-nc/4.0/
+  This file is NOT covered by the Apache License 2.0 and may be used for
+  non-commercial purposes only. Full text: third_party_licenses/CTR-GCN_LICENSE
+
+src/sstan/models/gcn/stgcn.py (in part)
+src/sstan/models/gcn/graph.py (in part)
+  Derived from ST-GCN (https://github.com/yysijie/st-gcn).
+  Copyright (c) 2018, Multimedia Laboratary, The Chinese University of Hong Kong.
+  Licensed under the BSD 2-Clause License.
+  Full text: third_party_licenses/ST-GCN_LICENSE
+
+preprocess/pose_module/DWPose.py
+preprocess/pose_module/RTMWPose.py
+  Derived from sl-hwgat (https://github.com/suvajit-patra/sl-hwgat).
+  Copyright (c) 2024 Suvajit Patra.
+  Licensed under the MIT License.
+  Full text: third_party_licenses/sl-hwgat_LICENSE
+
+-------------------------------------------------------------------------------
+Datasets
+-------------------------------------------------------------------------------
+
+The licenses above apply to the source code in this repository only. They do
+not apply to the datasets linked from data/README.md; see that file for the
+terms of use of the data.

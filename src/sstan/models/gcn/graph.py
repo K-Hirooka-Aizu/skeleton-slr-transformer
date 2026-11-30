@@ -1,3 +1,7 @@
+# Portions of this file are derived from ST-GCN (https://github.com/yysijie/st-gcn).
+# Copyright (c) 2018, Multimedia Laboratary, The Chinese University of Hong Kong.
+# Licensed under the BSD 2-Clause License; see third_party_licenses/ST-GCN_LICENSE.
+# Modifications are licensed under the Apache License 2.0.
 import numpy as np
 
 class Graph():
